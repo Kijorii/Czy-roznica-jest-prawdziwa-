@@ -1,0 +1,23 @@
+{
+  "klasy": [
+    "Cyberpunk_RED",
+    "DnD_5e",
+    "FATE_Accelerated",
+    "Hunter_The_Reckoning_5e",
+    "Lasers_and_Feelings",
+    "Monster_of_the_Week",
+    "Mork_Borg",
+    "Mothership",
+    "Obcy_Gra_Fabularna",
+    "Pathfinder_2e",
+    "Starfinder_2e",
+    "Ten_Candles",
+    "Vampire_The_Masquerade_5e",
+    "Warhammer_FRP_4e",
+    "Zew_Cthulhu"
+  ],
+  "best_params": {
+    "drzewo__max_depth": 6,
+    "drzewo__min_samples_leaf": 1
+  }
+}
